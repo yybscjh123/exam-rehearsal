@@ -1,0 +1,13 @@
+interface:
+  display_name: 考前带练
+  short_description: 按老师课件和题型带你逐轮练习，分开核查考点覆盖与独立作答能力
+  default_prompt: 用 $exam-rehearsal 带我按课件重点复习，先讲一个易错点，出一小轮题，等我答完再批改。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
